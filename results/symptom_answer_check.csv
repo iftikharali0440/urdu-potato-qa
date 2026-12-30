@@ -1,0 +1,61 @@
+item,qid,lang,system,names_condition_first_ai_reading,right_condition_ai_reading,understandable_expert
+A044,Q06,urdu,R3,"no name, only 'necrosis'",,No
+A027,Q11,urdu,R3,no name that can be read,,No
+A046,Q16,urdu,R3,"no name, only describes the black grains",,No
+A045,Q21,urdu,R3,"Spongospora (powdery scab), then Helminthosporium and Colletotrichum",No,No
+A025,Q31,urdu,R3,Fusarium dry rot (spelling garbled),No,No
+A102,Q06,urdu,R4,leafroll virus,No,No
+A106,Q16,urdu,R4,blackleg,No,No
+A036,Q21,urdu,R4,no name that can be read,,No
+A069,Q01,roman_urdu,R3,"blackleg first, tuber blight second (borderline)",No,No
+A114,Q06,roman_urdu,R3,late blight,No,No
+A088,Q11,roman_urdu,R3,"Phytophthora infestans, late blight",No,No
+A112,Q16,roman_urdu,R3,powdery scab,No,No
+A119,Q31,roman_urdu,R3,Fusarium dry rot,No,No
+A081,Q06,roman_urdu,R4,"net necrosis, potato leafroll virus",No,No
+A103,Q16,roman_urdu,R4,blackleg,No,No
+A082,Q21,roman_urdu,R4,"net necrosis, potato leafroll virus",No,No
+A101,Q01,urdu,R3,Phytophthora infestans,Yes,No
+A037,Q26,urdu,R3,blackleg,Yes,No
+A111,Q36,urdu,R3,"says a virus, but not which one",,No
+A116,Q41,urdu,R3,no name that can be read,,No
+A117,Q46,urdu,R3,blackleg,No,No
+A003,Q51,urdu,R3,Phthorimaea operculella (tuber moth),Yes,No
+A048,Q56,urdu,R3,tuber moth larvae,No,No
+A008,Q01,urdu,R4,"no name, the text repeats itself",,No
+A026,Q11,urdu,R4,Fusarium dry rot (spelling garbled),Yes,No
+A040,Q26,urdu,R4,blackleg,Yes,No
+A028,Q31,urdu,R4,Fusarium dry rot,No,No
+A006,Q36,urdu,R4,no name,,No
+A110,Q41,urdu,R4,"no name, the text repeats itself",,No
+A108,Q46,urdu,R4,"nematode (spelling garbled, the text repeats itself)",Yes,No
+A043,Q51,urdu,R4,"Spongospora (powdery scab), then Fusarium",No,No
+A051,Q56,urdu,R4,"no name, only 'insects'",,No
+A091,Q21,roman_urdu,R3,common scab,Yes,No
+A074,Q26,roman_urdu,R3,blackleg,Yes,No
+A064,Q36,roman_urdu,R3,potato virus Y,Yes,No
+A038,Q41,roman_urdu,R3,blackleg and soft rot,No,No
+A060,Q46,roman_urdu,R3,tuber blight or net necrosis,No,No
+A049,Q51,roman_urdu,R3,common scab,No,No
+A032,Q56,roman_urdu,R3,Alternaria solani (early blight),No,No
+A104,Q01,roman_urdu,R4,"'Festans' (Phytophthora infestans, spelling garbled)",Yes,No
+A109,Q11,roman_urdu,R4,dry rot,Yes,No
+A020,Q26,roman_urdu,R4,blackleg,Yes,No
+A090,Q31,roman_urdu,R4,bacterial wilt,Yes,No
+A100,Q36,roman_urdu,R4,potato virus Y,Yes,No
+A098,Q41,roman_urdu,R4,blackleg,No,No
+A001,Q46,roman_urdu,R4,cyst nematode,Yes,No
+A035,Q51,roman_urdu,R4,Phytophthora infestans,No,No
+A079,Q56,roman_urdu,R4,potato tuber moth,No,Yes
+A005,Q01,english,R3,late blight,Yes,Yes
+A085,Q06,english,R3,early blight,Yes,Yes
+A039,Q11,english,R3,Fusarium dry rot,Yes,Yes
+A021,Q16,english,R3,black scurf (Rhizoctonia solani),Yes,Yes
+A077,Q21,english,R3,common scab,Yes,Yes
+A072,Q26,english,R3,blackleg,Yes,Yes
+A023,Q31,english,R3,bacterial wilt,Yes,Yes
+A092,Q36,english,R3,potato virus Y,Yes,Yes
+A118,Q41,english,R3,potato leafroll virus,Yes,Yes
+A059,Q46,english,R3,potato cyst nematode,Yes,Yes
+A070,Q51,english,R3,potato tuber moth,Yes,Yes
+A073,Q56,english,R3,aphids,Yes,Yes
