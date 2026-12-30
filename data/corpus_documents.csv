@@ -1,0 +1,475 @@
+doc_id,title,condition,source,year
+WIKI_Phytophthora_infestans,Phytophthora infestans,late_blight,wikipedia,
+WIKI_Alternaria_solani,Alternaria solani,early_blight,wikipedia,
+WIKI_Rhizoctonia_solani,Rhizoctonia solani,black_scurf,wikipedia,
+WIKI_Common_scab,Common scab,common_scab,wikipedia,
+WIKI_Streptomyces_scabiei,Streptomyces scabiei,common_scab,wikipedia,
+WIKI_Blackleg_(potatoes),Blackleg (potatoes),blackleg,wikipedia,
+WIKI_Pectobacterium_atrosepticum,Pectobacterium atrosepticum,blackleg,wikipedia,
+WIKI_Ralstonia_solanacearum,Ralstonia solanacearum,bacterial_wilt,wikipedia,
+WIKI_Potato_virus_Y,Potato virus Y,pvy,wikipedia,
+WIKI_Potato_leafroll_virus,Potato leafroll virus,plrv,wikipedia,
+PMID34991415,Potato improvement through genetic engineering.,late_blight,pubmed,2021.0
+PMID34947053,Phytophthora infestans: An Overview of Methods and Attempts to Combat Late Blight.,late_blight,pubmed,2021.0
+PMID34605025,Phytophthora infestans Ago1-associated miRNA promotes potato late blight disease.,late_blight,pubmed,2022.0
+PMID31804581,Early Pep-13-induced immune responses are SERK3A/B-dependent in potato.,late_blight,pubmed,2019.0
+PMID22185336,The genus Phytophthora anno 2012.,late_blight,pubmed,2012.0
+PMID35576021,Late blight resistance genes in potato breeding.,late_blight,pubmed,2022.0
+PMID30107090,Tracking disease resistance deployment in potato breeding by enrichment sequencing.,late_blight,pubmed,2019.0
+PMID32325810,Ethylicin Prevents Potato Late Blight by Disrupting Protein Biosynthesis of Phytophthora infestans.,late_blight,pubmed,2020.0
+PMID33732813,Phytophthora infestans (Late blight) Infection Assay in a Detached Leaf of Potato.,late_blight,pubmed,2021.0
+PMID33239724,Genome-wide identification of Argonautes in Solanaceae with emphasis on potato.,late_blight,pubmed,2020.0
+PMID43238478,Late Blight of Potato in Israel: Milestones Along a 50-Year Journey.,late_blight,pubmed,2026.0
+PMID17731550,Potato protoplasts in crop improvement.,late_blight,pubmed,1980.0
+PMID26744218,MATE Transporter-Dependent Export of Hydroxycinnamic Acid Amides.,late_blight,pubmed,2016.0
+PMID29979126,How Does Phytophthora infestans Evade Control Efforts? Modern Insight Into the Late Blight Disease.,late_blight,pubmed,2018.0
+PMID16637185,Potato late blight in Morocco: characterization of Phytophthora infestans populations (virulence and mating type).,late_blight,pubmed,2005.0
+PMID31348964,PiRV-2 stimulates sporulation in Phytophthora infestans.,late_blight,pubmed,2019.0
+PMID37526862,Breeding strategies for late blight resistance in potato crop: recent developments.,late_blight,pubmed,2023.0
+PMID27441721,Contrasting Potato Foliage and Tuber Defense Mechanisms against the Late Blight Pathogen Phytophthora infestans.,late_blight,pubmed,2016.0
+PMID25788734,Plant-mediated gene silencing restricts growth of the potato late blight pathogen Phytophthora infestans.,late_blight,pubmed,2015.0
+PMID24872595,Profiling the secretome and extracellular proteome of the potato late blight pathogen Phytophthora infestans.,late_blight,pubmed,2014.0
+PMID35357158,Characterization of the Level and Type of Resistance of Potato Varieties to Late Blight (Phytophthora infestans).,late_blight,pubmed,2022.0
+PMID27233778,Silencing of six susceptibility genes results in potato late blight resistance.,late_blight,pubmed,2016.0
+PMID12233186,"Phytophthora infestans: populations, pathogenicity and phenylamides.",late_blight,pubmed,2002.0
+PMID38097321,Effectiveness of potato late blight (Phytophthora infestans) forecast by meteorological estimation in mountainous terrain based on CARAH rules.,late_blight,pubmed,2023.0
+PMID34897250,Control Efficacy of Bacillus velezensis AFB2-2 against Potato Late Blight Caused by Phytophthora infestans in Organic Potato Cultivation.,late_blight,pubmed,2021.0
+PMID16996740,Effector-triggered immunity by the plant pathogen Phytophthora.,late_blight,pubmed,2006.0
+PMID25738550,Population Structure of the Late Blight Pathogen Phytophthora infestans in a Potato Germplasm Nursery in Two Consecutive Years.,late_blight,pubmed,2015.0
+PMID31379758,Switchable Nitroproteome States of Phytophthora infestans Biology and Pathobiology.,late_blight,pubmed,2019.0
+PMID38679292,Botrytis cinerea detoxifies the sesquiterpenoid phytoalexin rishitin through multiple metabolizing pathways.,late_blight,pubmed,2024.0
+PMID39194875,Population Structure of Phytophthora infestans in Israel Changes Frequently Due to the Import of Asymptomatic Late Blight-Infected Potato Seed Tubers from Europe.,late_blight,pubmed,2024.0
+PMID38182981,Potato calcium sensor modules StCBL3-StCIPK7 and StCBL3-StCIPK24 negatively regulate plant immunity.,late_blight,pubmed,2024.0
+PMID38641970,Potato miR394 targets StA/N-INVE and StLCR to negatively regulate late blight resistance.,late_blight,pubmed,2024.0
+PMID30233606,BABA-Primed Histone Modifications in Potato for Intergenerational Resistance to Phytophthora infestans.,late_blight,pubmed,2018.0
+PMID40531937,Editing metacaspase (StMC7) gene enhances late blight resistance in Russet Burbank potato.,late_blight,pubmed,2025.0
+PMID18943947,Oospore Formation by Phytophthora infestans in Potato Tubers.,late_blight,pubmed,2001.0
+PMID37773211,First report of molecular identification of Phytophthora infestans causing potato late blight in Yemen.,late_blight,pubmed,2023.0
+PMID41495460,Host microenvironment in potato-Phytophthora infestans interaction revealed by single-cell spatiotemporal transcriptome.,late_blight,pubmed,2026.0
+PMID33161079,"Antifungal activity of chitosan against Phytophthora infestans, the pathogen of potato late blight.",late_blight,pubmed,2021.0
+PMID36585103,Pathogenesis-related protein 1 suppresses oomycete pathogen by targeting against AMPK kinase complex.,late_blight,pubmed,2023.0
+PMID38476108,Alternaria diseases on potato and tomato.,early_blight,pubmed,2024.0
+PMID36877688,Identification and functional analysis of protein secreted by Alternaria solani.,early_blight,pubmed,2023.0
+PMID31519257,Coix lacryma-jobi chymotrypsin inhibitor displays antifungal activity.,early_blight,pubmed,2019.0
+PMID32880963,Functional characterization of a defense-responsive bulnesol/elemol synthase from potato.,early_blight,pubmed,2021.0
+PMID38392095,A Mobile App for Detecting Potato Crop Diseases.,early_blight,pubmed,2024.0
+PMID30742554,Characterization of Early Blight Resistance in Potato Cultivars.,early_blight,pubmed,2019.0
+PMID30256185,Diversity and Virulence of Alternaria spp. Causing Potato Early Blight and Brown Spot in Wisconsin.,early_blight,pubmed,2019.0
+PMID40863466,Advancing Early Blight Detection in Potato Leaves Through ZeroShot Learning.,early_blight,pubmed,2025.0
+PMID33538396,Review: Holistic pest management against early blight disease towards sustainable agriculture.,early_blight,pubmed,2021.0
+PMID29432053,Gapless Genome Assembly of the Potato and Tomato Early Blight Pathogen Alternaria solani.,early_blight,pubmed,2018.0
+PMID35401646,Genetic Dissection of Early Blight Resistance in Tetraploid Potato.,early_blight,pubmed,2022.0
+PMID26536792,Screening of different Trichoderma species against agriculturally important foliar plant pathogens.,early_blight,pubmed,2015.0
+PMID26666175,Population genetic analysis reveals cryptic sex in the phytopathogenic fungus Alternaria alternata.,early_blight,pubmed,2015.0
+PMID30673487,Parasitic Fitness of Fungicide-Resistant and -Sensitive Isolates of Alternaria solani.,early_blight,pubmed,2018.0
+PMID36330303,Whole-genome sequencing elucidates the species-wide diversity and evolution of fungicide resistance in the early blight pathogen Alternaria solani.,early_blight,pubmed,2022.0
+PMID37274633,Morphological and Molecular Variability of Alternaria solani and Phytophthora infestans Causing Tomato Blights.,early_blight,pubmed,2023.0
+PMID35865290,Antifungal Activities of Pure and ZnO-Encapsulated Essential Oil of Zataria multiflora on Alternaria solani as the Pathogenic Agent of Tomato Early Blight Disease.,early_blight,pubmed,2022.0
+PMID36419507,Applications of Computer Vision on Automatic Potato Plant Disease Detection: A Systematic Literature Review.,early_blight,pubmed,2022.0
+PMID36500239,Inhibition of Phytopathogenic and Beneficial Fungi Applying Silver Nanoparticles In Vitro.,early_blight,pubmed,2022.0
+PMID38048930,Multifunctionality of AsCFEM6 and AsCFEM12 effectors from the potato early blight pathogen Alternaria solani.,early_blight,pubmed,2024.0
+PMID34571769,Qualitative and Quantitative Resistance against Early Blight Introgressed in Potato.,early_blight,pubmed,2021.0
+PMID33197382,Spatiotemporal Distribution of Potato-Associated Alternaria Species in Wisconsin.,early_blight,pubmed,2021.0
+PMID30694153,Identification and Enumeration of Small-Spored Alternaria Species Associated with Potato in the U.S. Northwest.,early_blight,pubmed,2016.0
+PMID30716825,First Report of Boscalid and Penthiopyrad-Resistant Isolates of Alternaria solani Causing Early Blight of Potato in Michigan.,early_blight,pubmed,2013.0
+PMID25492985,Large-spored Alternaria pathogens in section Porri disentangled.,early_blight,pubmed,2014.0
+PMID38529180,Multi-omics approaches to understand pathogenicity during potato early blight disease caused by Alternaria solani.,early_blight,pubmed,2024.0
+PMID30688619,Pathogenicity and Aggressiveness of Three Alternaria spp. on Potato Foliage in the U.S. Northwest.,early_blight,pubmed,2016.0
+PMID38912810,Alternaria solani effectors AsCEP19 and AsCEP20 reveal novel functions in pathogenicity and conidiogenesis.,early_blight,pubmed,2024.0
+PMID20808521,Genomics of fungal disease resistance in tomato.,early_blight,pubmed,2010.0
+PMID41981768,Drought stress intensifies early blight and compromises potato yield.,early_blight,pubmed,2026.0
+PMID38974188,CRISPR/Cas9 genome editing of potato StDMR6-1 results in plants less affected by different stress conditions.,early_blight,pubmed,2024.0
+PMID12927022,A novel antimicrobial protein isolated from potato (Solanum tuberosum) shares homology with an acid phosphatase.,early_blight,pubmed,2003.0
+PMID21184230,Production of marker-free disease-resistant potato using isopentenyl transferase gene as a positive selection marker.,early_blight,pubmed,2011.0
+PMID34686023,Transcriptome Analysis of Potato Infected with the Necrotrophic Pathogen Alternaria solani.,early_blight,pubmed,2021.0
+PMID34125655,Parasexual reproduction in Alternaria solani: Simple sequence repeat molecular evidence for haploidization.,early_blight,pubmed,2021.0
+PMID40518751,"Alternaria solani Effector AsCEP20, Essential for Virulence, Targets Potato StFtsH4 Protein to Suppress Plant Disease Resistance.",early_blight,pubmed,2025.0
+PMID40159112,Potato Virus Y Restricts Alternaria solani Growth During Co-Infection.,early_blight,pubmed,2025.0
+PMID30764305,First Report of Reduced Sensitivity to a QoI Fungicide in Isolates of Alternaria solani Causing Early Blight of Potato in Canada.,early_blight,pubmed,2008.0
+PMID33163322,"Potato dry rot disease: current status, pathogenomics and management.",dry_rot,pubmed,2020.0
+PMID32484149,"Cultivating famine: data, experimentation and food security, 1795-1848.",dry_rot,pubmed,2020.0
+PMID40265329,Antifungal phloroglucinol derivatives from Dryopteris fragrans (L.) Schott.,dry_rot,pubmed,2025.0
+PMID37623614,"Pathogenicity, Mycotoxin Production, and Control of Potato Dry Rot Caused by Fusarium spp.: A Review.",dry_rot,pubmed,2023.0
+PMID38543649,Identification and Pathogenicity of Fusarium Fungi Associated with Dry Rot of Potato Tubers.,dry_rot,pubmed,2024.0
+PMID34766353,Phylogeny and pathogenicity of Fusarium solani species complex (FSSC) associated with potato tubers.,dry_rot,pubmed,2021.0
+PMID40847275,"Identification and green synthesis of potato dry rot Fusarium falciforme silver nanoparticles, characterization and antibacterial activity.",dry_rot,pubmed,2025.0
+PMID39453190,"Effect of Temperature, Relative Humidity, and Incubation Time on the Mycotoxin Production by Fusarium spp. Responsible for Dry Rot in Potato Tubers.",dry_rot,pubmed,2024.0
+PMID39294205,Study on the preservation effect of 60Co-γ ray irradiation on potatoes.,dry_rot,pubmed,2024.0
+PMID39174841,Mycotoxin Accumulation in Dry Rot Potato Tubers from Algeria and Toxigenic Potential of Associated Isolates of Fusarium Genus.,dry_rot,pubmed,2024.0
+PMID39752748,Uncovering metabolite changes of potato Fusarium sambucinum infection based on a UPLC-Q-TOF metabonomic approach.,dry_rot,pubmed,2025.0
+PMID30823095,"First Report of Thiabendazole-Resistant Isolates of Fusarium sambucinum Infecting Stored Potatoes in Nova Scotia, Canada.",dry_rot,pubmed,2001.0
+PMID32011049,Antifungal activity of cinnamaldehyde against Fusarium sambucinum involves inhibition of ergosterol biosynthesis.,dry_rot,pubmed,2020.0
+PMID32924541,Pre- and postharvest measures used to control decay and mycotoxigenic fungi in potato (Solanum tuberosum L.) during storage.,dry_rot,pubmed,2022.0
+PMID30727256,Fusarium spp. Causing Dry Rot of Seed Potato Tubers in Michigan and Their Sensitivity to Fungicides.,dry_rot,pubmed,2012.0
+PMID15960681,Biological control agent of common scab disease by antagonistic strain Bacillus sp. sunhua.,dry_rot,pubmed,2005.0
+PMID30699587,First Report of Fusarium Root Rot of Stored Carrot Caused by Fusarium avenaceum in Serbia.,dry_rot,pubmed,2015.0
+PMID41440661,"Molecular Identification and Pathogenicity of Fusarium Fungi Causing Potato Dry Rot in Shanxi Province, China.",dry_rot,pubmed,2025.0
+PMID26880001,"Biocontrol agents promote growth of potato pathogens, depending on environmental conditions.",dry_rot,pubmed,2016.0
+PMID19290200,Plant-parasitic Nematode Problems in the Pacific Islands.,dry_rot,pubmed,1988.0
+PMID8526491,Production of volatile sesquiterpenes by Fusarium sambucinum strains with different abilities to synthesize trichothecenes.,dry_rot,pubmed,1995.0
+PMID12038574,"Response surface models to predict potato tuber infection by Fusarium sambucinum from duration of wetness and temperature, and dry rot lesion expansion from storage time and temperature.",dry_rot,pubmed,2002.0
+PMID30769410,First Report of Rhizome Blight of Ginger Caused by Binucleate Rhizoctonia AG-R in China.,dry_rot,pubmed,2008.0
+PMID30780924,First Report of Potato Tuber Sprout Rot Caused by Fusarium sambucinum in Michigan.,dry_rot,pubmed,2006.0
+PMID23605734,Diacetoxyscirpenol production by Fusarium sambucinum strain KF 735 on solid and liquid media.,dry_rot,pubmed,1991.0
+PMID27430509,Activation of phenylpropanoid pathway and PR of potato tuber against Fusarium sulphureum by fungal elicitor from Trichothecium roseum.,dry_rot,pubmed,2016.0
+PMID30823011,Formation of Phytophthora infestans Oospores in Nature on Tubers in Central Mexico.,dry_rot,pubmed,2002.0
+PMID7566056,Chemical and physiological characterization of taxa in the Fusarium sambucinum complex.,dry_rot,pubmed,1995.0
+PMID40004037,Inhibitory Effect and Mechanism of Dryocrassin ABBA Against Fusarium oxysporum.,dry_rot,pubmed,2025.0
+PMID40788452,Characterization of a β-N-acetylhexosaminidase CgNagase20 from Chaetomium globosum with antifungal activity against Fusarium sporotrichioides.,dry_rot,pubmed,2025.0
+PMID18943558,Use of quantitative molecular diagnostic assays to investigate fusarium dry rot in potato stocks and soil.,dry_rot,pubmed,2005.0
+PMID36680185,"Characterization of the First Alternavirus Identified in Fusarium avenaceum, the Causal Agent of Potato Dry Rot.",dry_rot,pubmed,2023.0
+PMID25687123,Isolation and characterization of two mitoviruses and a putative alphapartitivirus from Fusarium spp.,dry_rot,pubmed,2015.0
+PMID34239531,Real-Time PCR Assay for the Diagnosis and Quantification of Co-infections by Diaporthe batatas and Diaporthe destruens in Sweet Potato.,dry_rot,pubmed,2021.0
+PMID35164641,Inhibitory activity of Halobacillus trueperi S61 and its active extracts on potato dry rot.,dry_rot,pubmed,2022.0
+PMID21635960,Isolation and characterization of two strains of Fusarium oxysporum causing potato dry rot in Solanum tuberosum in Colombia.,dry_rot,pubmed,2011.0
+PMID36807883,Exploration of non-phytopathogenic Aspergillus spp. isolates recovered from soil and compost as potential source of bioactive metabolites for potato Fusarium dry rot control.,dry_rot,pubmed,2023.0
+PMID35744835,Volatile Organic Compounds and Physiological Parameters as Markers of Potato (Solanum tuberosum L.) Infection with Phytopathogens.,dry_rot,pubmed,2022.0
+PMID24530481,"Molecular phylogenetic and pathogenetic characterization of Fusarium solani species complex (FSSC), the cause of dry rot on potato in Iran.",dry_rot,pubmed,2014.0
+PMID30731816,"First Report of a Bionectria sp. Associated with a Stem Rot of Cardon Cactus (Pachycereus pringlei) in Baja California Sur, Mexico.",dry_rot,pubmed,2012.0
+PMID30686237,Characterization of Rhizoctonia solani Associated with Black Scurf in Cyprus.,black_scurf,pubmed,2016.0
+PMID36298833,Common but Nonpersistent Acquisitions of Plant Viruses by Plant-Associated Fungi.,black_scurf,pubmed,2022.0
+PMID36836328,"Diversity of Mycoviruses Present in Strains of Binucleate Rhizoctonia and Multinucleate Rhizoctonia, Causal Agents for Potato Stem Canker or Black Scurf.",black_scurf,pubmed,2023.0
+PMID30812463,Anastomosis Grouping of Rhizoctonia solani Associated with Black Scurf and Stem Canker of Potato in South Africa.,black_scurf,pubmed,2004.0
+PMID41327026,Bio-stimulants for plant growth promotion and sustainable management of Rhizoctonia Solani causing black scurf of potato tubers.,black_scurf,pubmed,2025.0
+PMID31821969,Functional characterization of potential PGPR exhibiting broad-spectrum antifungal activity.,black_scurf,pubmed,2020.0
+PMID39247796,"Antibacterial, antifungal, and phytochemical properties of Salsola kali ethanolic extract.",black_scurf,pubmed,2024.0
+PMID39575171,Systemic acquired resistance inducing chemicals mitigate black scurf disease in potato by activating defense-related enzymes.,black_scurf,pubmed,2024.0
+PMID35039210,Characterization and survival of broad-spectrum biocontrol agents against phytopathogenic fungi.,black_scurf,pubmed,2022.0
+PMID36057853,Effectiveness of slow-release fungicide formulations for suppressing potato pathogens.,black_scurf,pubmed,2022.0
+PMID35745481,"Establishment and Application of a Multiplex PCR Assay for the Rapid Detection of Rhizoctonia solani Anastomosis Group (AG)-3PT, the Pathogen Causing Potato Black Scurf and Stem Canker.",black_scurf,pubmed,2022.0
+PMID30682941,Phenotyping Brachiaria Genotypes to Assess Rhizoctonia Resistance by Comparing Three Inoculum Types.,black_scurf,pubmed,2017.0
+PMID12222952,Effects of agronomical measures on the microbial diversity of soils as related to the suppression of soil-borne plant pathogens.,black_scurf,pubmed,2002.0
+PMID34069593,Occurrence and Anastomosis Grouping of Rhizoctonia spp. Inducing Black Scurf and Greyish-White Felt-Like Mycelium on Carrot in Sweden.,black_scurf,pubmed,2021.0
+PMID24031515,Biological control of potato black scurf by rhizosphere associated bacteria.,black_scurf,pubmed,2010.0
+PMID39319007,Application of Asteraceae biomass and biofertilizers to improve potato crop health by controlling black scurf disease.,black_scurf,pubmed,2024.0
+PMID30009385,"Biosynthesis of Oxylipins by Rhizoctonia solani with Allene Oxide and Oleate 8S,9S-Diol Synthase Activities.",black_scurf,pubmed,2018.0
+PMID32192023,"Chemical Composition of an Aphid Antifeedant Extract from an Endophytic Fungus, Trichoderma sp. EFI671.",black_scurf,pubmed,2020.0
+PMID29807429,"Discovery of Methyl (5 Z)-[2-(2,4,5-Trioxopyrrolidin-3-ylidene)-4-oxo-1,3-thiazolidin-5-ylidene]acetates as Antifungal Agents against Potato Diseases.",black_scurf,pubmed,2018.0
+PMID25784695,"Nonribosomal peptides, key biocontrol components for Pseudomonas fluorescens In5, isolated from a Greenlandic suppressive soil.",black_scurf,pubmed,2015.0
+PMID35887419,"Multigene Phylogeny, Beauvericin Production and Bioactive Potential of Fusarium Strains Isolated in India.",black_scurf,pubmed,2022.0
+PMID28322849,Trans-cinnamic acid and Xenorhabdus szentirmaii metabolites synergize the potency of some commercial fungicides.,black_scurf,pubmed,2017.0
+PMID24844544,Fungal cellulase is an elicitor but its enzymatic activity is not required for its elicitor activity.,black_scurf,pubmed,2015.0
+PMID30861865,Occurrence of Vine Decline Diseases of Muskmelon in Guatemala.,black_scurf,pubmed,1997.0
+PMID30812966,First Report of Sharp Eyespot of Wheat in Egypt.,black_scurf,pubmed,2003.0
+PMID24987302,A simple method based on laboratory inoculum and field inoculum for evaluating potato resistance to black scurf caused by Rhizoctonia solani.,black_scurf,pubmed,2014.0
+PMID29087346,Phytopathogenic fungus hosts a plant virus: A naturally occurring cross-kingdom viral infection.,black_scurf,pubmed,2017.0
+PMID30861764,Characterization and Pathogenicity of Thanatephorus cucumeris from Sugar Beet in Minnesota.,black_scurf,pubmed,1997.0
+PMID21642342,Genetic diversity of Rhizoctonia solani associated with potato tubers in France.,black_scurf,pubmed,2011.0
+PMID23996143,"Collophora aceris, a novel antimycotic producing endophyte associated with Douglas Maple.",black_scurf,pubmed,2013.0
+PMID37495305,Solid-state fermentation in an earthen vessel: Trichoderma viride spore-based biopesticide production using corn cobs.,black_scurf,pubmed,2023.0
+PMID38638902,Genome sequencing and comparative genome analysis of Rhizoctonia solani AG-3.,black_scurf,pubmed,2024.0
+PMID34616376,Comparative Mitogenomic Analysis and the Evolution of Rhizoctonia solani Anastomosis Groups.,black_scurf,pubmed,2021.0
+PMID31144014,Antifungal and antimicrobial proteins and peptides of potato (Solanum tuberosum L.) tubers and their applications.,black_scurf,pubmed,2019.0
+PMID36854968,Astragalus-cultivated soil was a suitable bed soil for nurturing Angelica sinensis seedlings from the rhizosphere microbiome perspective.,black_scurf,pubmed,2023.0
+PMID30832113,First Report of Rhizoctonia solani AG-3 on Potato in Catalonia (NE Spain).,black_scurf,pubmed,2000.0
+PMID32813867,Determination of antimicrobial and antioxidant potential of agro-waste peels.,black_scurf,pubmed,2020.0
+PMID21534477,Antifungal activity of rhizospheric bacteria.,black_scurf,pubmed,2010.0
+PMID15809084,Antimicrobial activity studies on a trypsin-chymotrypsin protease inhibitor obtained from potato.,black_scurf,pubmed,2005.0
+PMID31817897,A Novel Genus of Actinobacterial Tectiviridae.,common_scab,pubmed,2019.0
+PMID32819175,Engineered biosynthesis of thaxtomin phytotoxins.,common_scab,pubmed,2020.0
+PMID31162023,Virulence mechanisms of plant-pathogenic Streptomyces species: an updated review.,common_scab,pubmed,2019.0
+PMID38190652,Regulation of virulence mechanisms in plant-pathogenic Streptomyces.,common_scab,pubmed,2024.0
+PMID34056303,Genomic and Metabolomic Analysis of the Potato Common Scab Pathogen Streptomyces scabiei.,common_scab,pubmed,2021.0
+PMID24131731,Phytotoxins produced by plant pathogenic Streptomyces species.,common_scab,pubmed,2014.0
+PMID34615364,Streptomyces rhizophilus Causes Potato Common Scab Disease.,common_scab,pubmed,2022.0
+PMID37930748,Diverse mobile genetic elements shaped the evolution of Streptomyces virulence.,common_scab,pubmed,2023.0
+PMID35085064,"Streptomyces caniscabiei sp. nov., which causes potato common scab and is distributed across the world.",common_scab,pubmed,2022.0
+PMID30709420,The occurrence of potato common scab correlates with the community composition and function of the geocaulosphere soil microbiome.,common_scab,pubmed,2019.0
+PMID30678602,Genotypic and Phenotypic Characterization of Streptomyces Species Causing Potato Common Scab in Uruguay.,common_scab,pubmed,2017.0
+PMID34091692,A new Streptomyces scabies-infecting bacteriophage from Egypt with promising biocontrol traits.,common_scab,pubmed,2021.0
+PMID40085926,Interactions between common scab-inducing strains on potato suberin.,common_scab,pubmed,2025.0
+PMID20396949,What does it take to be a plant pathogen: genomic insights from Streptomyces species.,common_scab,pubmed,2010.0
+PMID33161551,Bioactive Streptomycetes from Isolation to Applications: A Tasmanian Potato Farm Example.,common_scab,pubmed,2021.0
+PMID34346752,"Identification of Novel Rotihibin Analogues in Streptomyces scabies, Including Discovery of Its Biosynthetic Gene Cluster.",common_scab,pubmed,2021.0
+PMID35213576,Antimicrobial effect and mechanism of bovine lactoferrin against the potato common scab pathogen Streptomyces scabiei.,common_scab,pubmed,2022.0
+PMID34673237,Stepwise increase of thaxtomins production in Streptomyces albidoflavus J1074 through combinatorial metabolic engineering.,common_scab,pubmed,2021.0
+PMID34792466,Pan-genome analysis identifies intersecting roles for Pseudomonas specialized metabolites in potato pathogen inhibition.,common_scab,pubmed,2021.0
+PMID26780437,Toughing It Out--Disease-Resistant Potato Mutants Have Enhanced Tuber Skin Defenses.,common_scab,pubmed,2016.0
+PMID32976057,"Diversity and Virulence of Streptomyces spp. Causing Potato Common Scab in Prince Edward Island, Canada.",common_scab,pubmed,2021.0
+PMID34077259,Inhibition of Three Potato Pathogens by Phenazine-Producing Pseudomonas spp. Is Associated with Multiple Biocontrol-Related Traits.,common_scab,pubmed,2021.0
+PMID41854254,Genetic diversity of Streptomyces species causing potato common scab in northern China.,common_scab,pubmed,2026.0
+PMID17340119,Effect of carbohydrates on the production of thaxtomin A by Streptomyces acidiscabies.,common_scab,pubmed,2007.0
+PMID39207110,"Understanding the biosynthesis, metabolic regulation, and anti-phytopathogen activity of 3,7-dihydroxytropolone in Pseudomonas spp.",common_scab,pubmed,2024.0
+PMID34769466,iTRAQ-Based Proteomics Analysis of Response to Solanum tuberosum Leaves Treated with the Plant Phytotoxin Thaxtomin A.,common_scab,pubmed,2021.0
+PMID29698535,Biological control of potato common scab by Bacillus amyloliquefaciens Ba01.,common_scab,pubmed,2018.0
+PMID34413844,Comparative Genomics of Potato Common Scab-Causing Streptomyces spp. Displaying Varying Virulence.,common_scab,pubmed,2021.0
+PMID27502745,Promiscuous Pathogenicity Islands and Phylogeny of Pathogenic Streptomyces spp.,common_scab,pubmed,2016.0
+PMID38255824,Potato Microbiome: Relationship with Environmental Factors and Approaches for Microbiome Modulation.,common_scab,pubmed,2024.0
+PMID38520838,"Isolation, characterization and application of noble bacteriophages targeting potato common scab pathogen Streptomyces stelliscabiei.",common_scab,pubmed,2024.0
+PMID30812542,Characterization of Streptomycetes Causing Potato Common Scab in Korea.,common_scab,pubmed,2003.0
+PMID30708536,First Report of Streptomyces galilaeus Associated with Common Scab in China.,common_scab,pubmed,2014.0
+PMID31107631,Positive and Negative Regulation of the Virulence-Associated Coronafacoyl Phytotoxin in the Potato Common Scab Pathogen Streptomyces scabies.,common_scab,pubmed,2019.0
+PMID26524546,Isolation and Characterization of Plant-Pathogenic Streptomyces Species Associated with Common Scab-Infected Potato Tubers in Newfoundland.,common_scab,pubmed,2016.0
+PMID19467551,"The thaxtomin phytotoxins: sources, synthesis, biosynthesis, biotransformation and biological activity.",common_scab,pubmed,2009.0
+PMID37149838,Deciphering host-pathogen interaction during Streptomyces spp. infestation of potato.,common_scab,pubmed,2023.0
+PMID30699653,First Report of Streptomyces europaeiscabiei Causing Common Scab on Potato in Finland.,common_scab,pubmed,2014.0
+PMID37791952,Common scab disease: structural basis of elicitor recognition in pathogenic Streptomyces species.,common_scab,pubmed,2023.0
+PMID32549369,Pectobacterium atrosepticum Biosensor for Monitoring Blackleg and Soft Rot Disease of Potato.,blackleg,pubmed,2020.0
+PMID38952990,Molecular characterization of Pectobacterium atrosepticum infecting potato and its management through chemicals.,blackleg,pubmed,2024.0
+PMID29958075,The Changing Face of Bacterial Soft-Rot Diseases.,blackleg,pubmed,2018.0
+PMID30716837,First Report of Potato Blackleg Disease Caused by Pectobacterium atrosepticum in Guangdong China.,blackleg,pubmed,2013.0
+PMID33466309,"Pectobacterium brasiliense: Genomics, Host Range and Disease Management.",blackleg,pubmed,2021.0
+PMID33301200,"Pectobacterium atrosepticum KDPG aldolase, Eda, participates in the Entner-Doudoroff pathway and independently inhibits expression of virulence determinants.",blackleg,pubmed,2021.0
+PMID40737171,Pectobacterium atrosepticum SCRI1043 flagella mediate adherence to potato plants indirectly through motility.,blackleg,pubmed,2025.0
+PMID38623551,Total mRNA sequence dataset from Pectobacterium atrosepticum colonising potato or radish roots.,blackleg,pubmed,2024.0
+PMID24370960,GSL2 over-expression confers resistance to Pectobacterium atrosepticum in potato.,blackleg,pubmed,2014.0
+PMID36973860,Landscape Epidemiology of Potato Blackleg.,blackleg,pubmed,2023.0
+PMID29757952,Novel N4-Like Bacteriophages of Pectobacterium atrosepticum.,blackleg,pubmed,2018.0
+PMID34296953,Stringent Response in Bacteria and Plants with Infection.,blackleg,pubmed,2021.0
+PMID30125186,Pectobacterium and Dickeya Responsible for Potato Blackleg Disease in New York State in 2016.,blackleg,pubmed,2018.0
+PMID32150503,Species Diversity of Dickeya and Pectobacterium Causing Potato Blackleg Disease in Pakistan.,blackleg,pubmed,2020.0
+PMID32876175,Chemical composition and biological activities of essential oil from flowers of Psidium guajava (Myrtaceae).,blackleg,pubmed,2021.0
+PMID36144442,Genetic Diversity of Pectobacterium spp. on Potato in Serbia.,blackleg,pubmed,2022.0
+PMID29800700,Antibacterial activity of the bioactive compounds identified in three woody plants against some pathogenic bacteria.,blackleg,pubmed,2018.0
+PMID30872786,The rsmS (ybaM) mutation causes bypass suppression of the RsmAB post-transcriptional virulence regulation system in enterobacterial phytopathogens.,blackleg,pubmed,2019.0
+PMID39124263,Pectobacterium punjabense Causing Blackleg and Soft Rot of Potato: The First Report in the Russian Federation.,blackleg,pubmed,2024.0
+PMID26118792,Microbial population dynamics in response to Pectobacterium atrosepticum infection in potato tubers.,blackleg,pubmed,2015.0
+PMID34073295,Essential Oils from Two Apiaceae Species as Potential Agents in Organic Crops Protection.,blackleg,pubmed,2021.0
+PMID12448721,"The regulation of virulence in phytopathogenic Erwinia species: quorum sensing, antibiotics and ecological considerations.",blackleg,pubmed,2002.0
+PMID32960719,Metabolites from Wild Potato Inhibit Virulence Factors of the Soft Rot and Blackleg Pathogen Pectobacterium brasiliense.,blackleg,pubmed,2021.0
+PMID36938006,Identification and characterization of opportunistic pathogen Pectobacterium polonicum causing potato blackleg in China.,blackleg,pubmed,2023.0
+PMID29297963,Matrix approach to the simultaneous detection of multiple potato pathogens by real-time PCR.,blackleg,pubmed,2018.0
+PMID38882333,In vitro and in vivo antibacterial activity of selected essential oil components against Pectobacterium carotovorum subsp. carotovorum and Pectobacterium atrosepticum causing bacterial soft rot of potato tubers.,blackleg,pubmed,2024.0
+PMID36009986,Microbial Profiling of Potato-Associated Rhizosphere Bacteria under Bacteriophage Therapy.,blackleg,pubmed,2022.0
+PMID24551247,A type VI secretion system is involved in Pseudomonas fluorescens bacterial competition.,blackleg,pubmed,2014.0
+PMID30673465,Population Structure and Biodiversity of Pectobacterium parmentieri Isolated from Potato Fields in Temperate Climate.,blackleg,pubmed,2018.0
+PMID34371610,The Modification of Plant Cell Wall Polysaccharides in Potato Plants during Pectobacterium atrosepticum-Caused Infection.,blackleg,pubmed,2021.0
+PMID27450435,Sensitive and rapid detection of Pectobacterium atrosepticum by targeting the gyrB gene using a real-time loop-mediated isothermal amplification assay.,blackleg,pubmed,2016.0
+PMID33404272,Identification of Pectobacterium versatile Causing Blackleg of Potato in New York State.,blackleg,pubmed,2021.0
+PMID26929403,Structural plasticity and in vivo activity of Cas1 from the type I-F CRISPR-Cas system.,blackleg,pubmed,2016.0
+PMID30239330,"Pectobacterium punjabense sp. nov., isolated from blackleg symptoms of potato plants in Pakistan.",blackleg,pubmed,2018.0
+PMID18667571,Microarray profiling of host-extract-induced genes and characterization of the type VI secretion cluster in the potato pathogen Pectobacterium atrosepticum.,blackleg,pubmed,2008.0
+PMID32840436,Occurrence and Identification of Pectobacterium carotovorum subsp. brasiliensis and Dickeya dianthicola Causing Blackleg in Some Potato Fields in Serbia.,blackleg,pubmed,2021.0
+PMID34068828,The First Polish Isolate of a Novel Species Pectobacterium aquaticum Originates from a Pomeranian Lake.,blackleg,pubmed,2021.0
+PMID30384906,Biological control of the soft rot bacterium Pectobacterium carotovorum by Bacillus amyloliquefaciens strain Ar10 producing glycolipid-like compounds.,blackleg,pubmed,2018.0
+PMID23226499,In vivo protein interactions and complex formation in the Pectobacterium atrosepticum subtype I-F CRISPR/Cas System.,blackleg,pubmed,2012.0
+PMID39143817,Ralstonia solanacearum Species Complex in Australia.,bacterial_wilt,pubmed,2024.0
+PMID32567386,Antibacterial and herbicidal properties of secondary metabolites from fungi.,bacterial_wilt,pubmed,2021.0
+PMID38690890,Calcium modulation of bacterial wilt disease on potato.,bacterial_wilt,pubmed,2024.0
+PMID36691487,"Potato bacterial wilt in Ethiopia: history, current status, and future perspectives.",bacterial_wilt,pubmed,2023.0
+PMID39604853,Engineering seed microenvironment with embedded bacteriophages and plant growth promoting rhizobacteria.,bacterial_wilt,pubmed,2024.0
+PMID32720880,Molecular Diversity and Pathogenicity of Ralstonia solanacearum Species Complex Associated With Bacterial Wilt of Potato in Rwanda.,bacterial_wilt,pubmed,2021.0
+PMID37843648,Potential of algal-based products for the management of potato brown rot disease.,bacterial_wilt,pubmed,2023.0
+PMID31988623,QTL analysis of resistance to bacterial wilt caused by Ralstonia solanacearum in potato.,bacterial_wilt,pubmed,2019.0
+PMID34059659,The role of the MAP kinase-kinase protein StMKK1 in potato immunity to different pathogens.,bacterial_wilt,pubmed,2021.0
+PMID32626235,Pest categorisation of the Ralstonia solanacearum species complex.,bacterial_wilt,pubmed,2019.0
+PMID28769944,"Diversity, Pathogenicity, and Current Occurrence of Bacterial Wilt Bacterium Ralstonia solanacearum in Peru.",bacterial_wilt,pubmed,2017.0
+PMID41721629,Integrated Experimental and Transcriptomic Analyses of Motility Genes in Ralstonia solanacearum F1C1.,bacterial_wilt,pubmed,2026.0
+PMID23718203,"Ralstonia solanacearum, a widespread bacterial plant pathogen in the post-genomic era.",bacterial_wilt,pubmed,2013.0
+PMID34448170,Molecular Detection of Ralstonia solanacearum to Facilitate Breeding for Resistance to Bacterial Wilt in Potato.,bacterial_wilt,pubmed,2021.0
+PMID30621133,Enlargement of Gold Nanoparticles for Sensitive Immunochromatographic Diagnostics of Potato Brown Rot.,bacterial_wilt,pubmed,2019.0
+PMID39397304,Ralstonia solanacearum Infection Drives the Assembly and Functional Adaptation of Potato Rhizosphere Microbial Communities.,bacterial_wilt,pubmed,2024.0
+PMID31272278,Molecular Epidemiology of Ralstonia solanacearum Species Complex Strains Causing Bacterial Wilt of Potato in Uganda.,bacterial_wilt,pubmed,2019.0
+PMID37439699,Paraburkholderia sabiae Uses One Type VI Secretion System (T6SS-1) as a Powerful Weapon against Notorious Plant Pathogens.,bacterial_wilt,pubmed,2023.0
+PMID35678057,Field Performance of Resistant Potato Genotypes Transformed with the EFR Receptor from Arabidopsis thaliana in the Absence of Bacterial Wilt (Ralstonia solanacearum).,bacterial_wilt,pubmed,2022.0
+PMID31994983,Genetic Structure of Ralstonia solanacearum and Ralstonia pseudosolanacearum in Brazil.,bacterial_wilt,pubmed,2020.0
+PMID30754232,Bacterial Wilt of Solanaceae Caused by Ralstonia solanacearum Race 1 Biovar 3 in Mali.,bacterial_wilt,pubmed,2010.0
+PMID25880642,Transcriptome responses to Ralstonia solanacearum infection in the roots of the wild potato Solanum commersonii.,bacterial_wilt,pubmed,2015.0
+PMID10469131,Identification and characterization of cDNA clones encoding hydroxycinnamoyl-CoA:tyramine N-hydroxycinnamoyltransferase from tobacco.,bacterial_wilt,pubmed,1999.0
+PMID36647186,Presence of Ralstonia pseudosolanacearum (Phylotype I) in Aquatic Environments in the Netherlands.,bacterial_wilt,pubmed,2023.0
+PMID36147778,"Antibacterial activity of guava, moringa, camphor bush and pelargonium extracts against bacterial wilt (Ralstonia pseudosolanacearum sp. nov.) of potato.",bacterial_wilt,pubmed,2022.0
+PMID25888333,Comparative genomic analysis of Ralstonia solanacearum reveals candidate genes for host specificity.,bacterial_wilt,pubmed,2015.0
+PMID24625323,Simultaneous detection of RNA and DNA targets based on multiplex isothermal amplification.,bacterial_wilt,pubmed,2014.0
+PMID33113847,Taxonomy and Phylogenetic Research on Ralstonia solanacearum Species Complex: A Complex Pathogen with Extraordinary Economic Consequences.,bacterial_wilt,pubmed,2020.0
+PMID15012553,QTL mapping and quantitative disease resistance in plants.,bacterial_wilt,pubmed,1996.0
+PMID32454004,NAC transcription factor involves in regulating bacterial wilt resistance in potato.,bacterial_wilt,pubmed,2020.0
+PMID38256773,Screening for Resistance Resources against Bacterial Wilt in Wild Potato.,bacterial_wilt,pubmed,2024.0
+PMID33052451,Rapid diagnosis of Ralstonia solanacearum infection sweet potato in China by loop-mediated isothermal amplification.,bacterial_wilt,pubmed,2021.0
+PMID29422785,Analysis of Genetic and Pathogenic Diversity of Ralstonia solanacearum Causing Potato Bacterial Wilt in Korea.,bacterial_wilt,pubmed,2018.0
+PMID31559020,Potato virus Y; the Andean connection.,pvy,pubmed,2019.0
+PMID31322977,Detection and Quantification of Potato virus Y Genomes in Single Aphid Stylets.,pvy,pubmed,2019.0
+PMID37834280,The Temporal and Geographical Dynamics of Potato Virus Y Diversity in Russia.,pvy,pubmed,2023.0
+PMID40805629,Molecular Mechanisms of Potato Plant-Virus-Vector Interactions.,pvy,pubmed,2025.0
+PMID22682169,Viruses of potato.,pvy,pubmed,2012.0
+PMID33709906,Different potato virus Y strains frequently co-localize in single epidermal leaf cells and in the aphid stylet.,pvy,pubmed,2021.0
+PMID34161221,Virus and helper component interactions favour the transmission of recombinant potato virus Y strains.,pvy,pubmed,2021.0
+PMID36010654,Rychc Confers Extreme Resistance to Potato virus Y in Potato.,pvy,pubmed,2022.0
+PMID31783643,Potato Virus Y Infection Alters Small RNA Metabolism and Immune Response in Tomato.,pvy,pubmed,2019.0
+PMID30699694,"Potato virus Y: Contact Transmission, Stability, Inactivation, and Infection Sources.",pvy,pubmed,2015.0
+PMID23915135,Continuous and emerging challenges of Potato virus Y in potato.,pvy,pubmed,2013.0
+PMID32316258,Screening for Resistance to PVY in Australian Potato Germplasm.,pvy,pubmed,2020.0
+PMID37811937,M13KO7 bacteriophage enables Potato Virus Y detection.,pvy,pubmed,2023.0
+PMID30501466,Genetic Diversity of Potato virus Y in Potato Production Areas in Northeast China.,pvy,pubmed,2019.0
+PMID30412456,"Identification and Molecular Characterization of Recombinant Potato Virus Y (PVY) in Potato from South Korea, PVYNTN Strain.",pvy,pubmed,2019.0
+PMID38736172,"Dynamics of Potato Virus Y Infection Pressure and Strain Composition in the San Luis Valley, Colorado.",pvy,pubmed,2024.0
+PMID34080887,Potato Virus Y Biological Strain Group YD: Hypersensitive Resistance Genes Elicited and Phylogenetic Placement.,pvy,pubmed,2021.0
+PMID30708762,"First Report of Potato virus Y in Potato in West Java, Indonesia.",pvy,pubmed,2014.0
+PMID28959310,"Heterologous Expression of Potato Virus Y Coat Protein, Isolate Pot187.",pvy,pubmed,2015.0
+PMID35627117,Advances in RNA-Silencing-Related Resistance against Viruses in Potato.,pvy,pubmed,2022.0
+PMID21692643,"Distribution of Potato virus Y in potato plant organs, tissues, and cells.",pvy,pubmed,2011.0
+PMID30694150,"Occurrence and Molecular Characterization of Recombinant Potato virus YNTN Isolates from Sulawesi, Indonesia.",pvy,pubmed,2016.0
+PMID25900563,Tobacco susceptibility to Potato virus Y(NTN) infection is affected by grafting and endogenous cytokinin content.,pvy,pubmed,2015.0
+PMID33659360,Generation and in Planta Functional Analysis of Potato Virus Y mutants.,pvy,pubmed,2020.0
+PMID35549883,Aspartic protease inhibitor enhances resistance to potato virus Y and A in transgenic potato plants.,pvy,pubmed,2022.0
+PMID31950199,Natural resistance to Potato virus Y in Solanum tuberosum Group Phureja.,pvy,pubmed,2020.0
+PMID34813711,Prevalence and Strain Composition of Potato virus Y Circulating in Potato Fields in China's North-Central Province of Shanxi.,pvy,pubmed,2022.0
+PMID37620620,Cas13a-based multiplex RNA targeting for potato virus Y.,pvy,pubmed,2023.0
+PMID30708874,First Report of Recombinant Potato virus Y Strains Infecting Potato in Jordan.,pvy,pubmed,2014.0
+PMID35072502,Potato Virus Y Strain N-Wi Offers Cross-Protection in Potato Against Strain NTN-NW by Superior Competition.,pvy,pubmed,2022.0
+PMID36504828,Insight into aphid mediated Potato Virus Y transmission: A molecular to bioinformatics prospective.,pvy,pubmed,2022.0
+PMID27813549,"Biological, serological and molecular typing of potato virus Y (PVY) isolates from Tunisia.",pvy,pubmed,2016.0
+PMID33969155,Molecular and biological characterization of Potato virus Y detected in zucchini in China.,pvy,pubmed,2021.0
+PMID22655074,Phylogeography and molecular evolution of potato virus Y.,pvy,pubmed,2012.0
+PMID33889169,Extreme Resistance to Viruses in Potato and Soybean.,pvy,pubmed,2021.0
+PMID33322703,Potato Virus Y Emergence and Evolution from the Andes of South America to Become a Major Destructive Pathogen of Potato and Other Solanaceous Crops Worldwide.,pvy,pubmed,2020.0
+PMID33324488,The evolutionary history and global spatio-temporal dynamics of potato virus Y.,pvy,pubmed,2020.0
+PMID33267640,Molecular and Biological Characterization of Recombinant Isolates of Potato virus Y Circulating in Potato Fields in Mexico.,pvy,pubmed,2021.0
+PMID28811755,A Novel Recombined Potato virus Y Isolate in China.,pvy,pubmed,2017.0
+PMID19597695,Molecular characterization and detection of recombinant isolates of potato virus Y from China.,pvy,pubmed,2009.0
+PMID27997761,The enemy within: phloem-limited pathogens.,plrv,pubmed,2018.0
+PMID34907187,Potato leafroll virus reduces Buchnera aphidocola titer and alters vector transcriptome responses.,plrv,pubmed,2021.0
+PMID31758809,"A polerovirus, Potato leafroll virus, alters plant-vector interactions using three viral proteins.",plrv,pubmed,2020.0
+PMID18631609,Purification and characterization of potato leafroll virus.,plrv,pubmed,1979.0
+PMID40523116,Potato Leafroll Virus in the Aphid Holobiont: Interactions Shaping Vector Biology.,plrv,pubmed,2025.0
+PMID29930292,A conditional silencing suppression system for transient expression.,plrv,pubmed,2018.0
+PMID36103343,Approved Genetically Modified Potatoes (Solanum tuberosum) for Improved Stress Resistance and Food Safety.,plrv,pubmed,2022.0
+PMID36590416,Global genetic diversity and evolutionary patterns among Potato leafroll virus populations.,plrv,pubmed,2022.0
+PMID29659986,Brassica yellows virus P0 protein impairs the antiviral activity of NbRAF2 in Nicotiana benthamiana.,plrv,pubmed,2018.0
+PMID34813955,Crystal structure of the potato leafroll virus coat protein and implications for viral assembly.,plrv,pubmed,2022.0
+PMID22017770,Top 10 plant viruses in molecular plant pathology.,plrv,pubmed,2011.0
+PMID32734508,Sequencing and phylogenetic characterization of a novel Polerovirus from Nicotiana tabacum.,plrv,pubmed,2020.0
+PMID36174104,"Complex and simple translational readthrough signals in pea enation mosaic virus 1 and potato leafroll virus, respectively.",plrv,pubmed,2022.0
+PMID36289207,Polerovirus N-terminal readthrough domain structures reveal molecular strategies for mitigating virus transmission by aphids.,plrv,pubmed,2022.0
+PMID30818692,First Report of Twenty-two New Hosts of Potato leafroll virus.,plrv,pubmed,2002.0
+PMID29018316,Temperature and CO2 Level Influence Potato leafroll virus Infection in Solanum tuberosum.,plrv,pubmed,2017.0
+PMID27932519,Host Plants Indirectly Influence Plant Virus Transmission by Altering Gut Cysteine Protease Activity of Aphid Vectors.,plrv,pubmed,2017.0
+PMID11038393,Mechanical transmission of Potato leafroll virus.,plrv,pubmed,2000.0
+PMID34843825,Rapid detection of Potato leafroll virus and Potato virus Y by reverse transcription loop-mediated isothermal amplification method in north-east India.,plrv,pubmed,2022.0
+PMID33328519,Inhibition of potato leafroll virus multiplication and systemic translocation by siRNA constructs against putative ATPase fold of movement protein.,plrv,pubmed,2020.0
+PMID28994713,The Luteovirus P4 Movement Protein Is a Suppressor of Systemic RNA Silencing.,plrv,pubmed,2017.0
+PMID35186663,Knockdown of capsid protein encoding novel ATPase domain inhibits genome packaging in potato leafroll virus.,plrv,pubmed,2022.0
+PMID9420234,Potato leafroll virus binds to the equatorial domain of the aphid endosymbiotic GroEL homolog.,plrv,pubmed,1998.0
+PMID30841288,First Report of Potato Spindle Tuber Viroid in Costa Rica.,plrv,pubmed,1999.0
+PMID35602024,Comparison of Potato Viromes Between Introduced and Indigenous Varieties.,plrv,pubmed,2022.0
+PMID32626493,Pest categorisation of potato leafroll virus (non-EU isolates).,plrv,pubmed,2020.0
+PMID30780404,Bidens mottle virus Identified in Tropical Soda Apple in Florida.,plrv,pubmed,2007.0
+PMID25787689,"Potato leafroll virus structural proteins manipulate overlapping, yet distinct protein interaction networks during infection.",plrv,pubmed,2015.0
+PMID1895057,The phylogeny of RNA-dependent RNA polymerases of positive-strand RNA viruses.,plrv,pubmed,1991.0
+PMID28921459,Chimeric Virus as a Source of the Potato Leafroll Virus Antigen.,plrv,pubmed,2017.0
+PMID31790776,Phylogenetic classification of a group of self-replicating RNAs that are common in co-infections with poleroviruses.,plrv,pubmed,2020.0
+PMID33825200,Occurrence and distribution of viruses infecting potato in Russia.,plrv,pubmed,2021.0
+PMID37958540,"Virome Analysis of Aconitum carmichaelii Reveals Infection by Eleven Viruses, including Two Potentially New Species.",plrv,pubmed,2023.0
+PMID32357496,Chimeric Virus Made from crTMV RNA and the Coat Protein of Potato Leafroll Virus is Targeted to the Nucleolus and Can Infect Nicotiana benthamiana Mechanically.,plrv,pubmed,2020.0
+PMID12075102,"Sequence analysis of Potato leafroll virus isolates reveals genetic stability, major evolutionary events and differential selection pressure between overlapping reading frame products.",plrv,pubmed,2002.0
+PMID23807432,"Different reactions of potato varieties to infection by potato leafroll virus, and associated responses by its vector, Myzus persicae (Sulzer).",plrv,pubmed,2013.0
+PMID38665158,Commodity risk assessment of Petunia spp. and Calibrachoa spp. unrooted cuttings from Kenya.,plrv,pubmed,2024.0
+PMID33709540,Potato cyst nematodes Globodera rostochiensis and G. pallida.,cyst_nematode,pubmed,2021.0
+PMID33478144,"Taxonomy, Morphological and Molecular Identification of the Potato Cyst Nematodes, Globodera pallida and G. rostochiensis.",cyst_nematode,pubmed,2021.0
+PMID31100997,Current Status of Potato Cyst Nematodes in North America.,cyst_nematode,pubmed,2019.0
+PMID36528656,Predicting potential global distribution and risk regions for potato cyst nematodes (Globodera rostochiensis and Globodera pallida).,cyst_nematode,pubmed,2022.0
+PMID28241060,Nematode neuropeptides as transgenic nematicides.,cyst_nematode,pubmed,2017.0
+PMID19279771,Probability of Globodera rostochiensis Spread on Equipment and Potato Tubers.,cyst_nematode,pubmed,1993.0
+PMID37840978,Studies of potato resistance to Globodera rostochiensis revealed novel alleles for 57R marker.,cyst_nematode,pubmed,2023.0
+PMID34136331,Rapid and sensitive detection of potato cyst nematode Globodera rostochiensis by loop-mediated isothermal amplification assay.,cyst_nematode,pubmed,2021.0
+PMID28634407,"Analysis of survival and hatching transcriptomes from potato cyst nematodes, Globodera rostochiensis and G. pallida.",cyst_nematode,pubmed,2017.0
+PMID33860249,"Biology, pathotype, and virulence of Globodera rostochiensis populations from Kenya.",cyst_nematode,pubmed,2021.0
+PMID36275579,"Sustainable management of the potato cyst nematode, Globodera rostochiensis, with two microbial fermentation products.",cyst_nematode,pubmed,2022.0
+PMID30780413,"Occurrence of Potato Cyst Nematode, Globodera rostochiensis, on Potato in the Saint-Amable Region, Quebec, Canada.",cyst_nematode,pubmed,2007.0
+PMID32899615,Bacterial Microbiota Isolated from Cysts of Globodera rostochiensis (Nematoda: Heteroderidae).,cyst_nematode,pubmed,2020.0
+PMID24981609,QTL mapping in autotetraploids using SNP dosage information.,cyst_nematode,pubmed,2014.0
+PMID30731723,"First Report of the Golden Potato Cyst Nematode, Globodera rostochiensis, in Bosnia and Herzegovina.",cyst_nematode,pubmed,2011.0
+PMID28848248,Techniques for characterization and eradication of potato cyst nematode: a review.,cyst_nematode,pubmed,2017.0
+PMID31861665,Abamectin Efficacy on the Potato Cyst Nematode Globodera pallida.,cyst_nematode,pubmed,2019.0
+PMID29509804,Novel RNA viruses within plant parasitic cyst nematodes.,cyst_nematode,pubmed,2018.0
+PMID19259482,Morphological and Molecular Identification of Globodera pallida Associated with Potato in Idaho.,cyst_nematode,pubmed,2007.0
+PMID30256186,"Molecular Assessment of the Introduction and Spread of Potato Cyst Nematode, Globodera rostochiensis, in Victoria, Australia.",cyst_nematode,pubmed,2019.0
+PMID33669335,Integrative Morphometric and Molecular Approach to Update the Impact and Distribution of Potato Cyst Nematodes Globodera rostochiensis and Globodera pallida (Tylenchida: Heteroderidae) in Algeria.,cyst_nematode,pubmed,2021.0
+PMID31573395,A Spatiotemporal Analysis and Dispersal Patterns of the Potato Cyst Nematode Globodera pallida in Idaho.,cyst_nematode,pubmed,2020.0
+PMID20565681,Molecular aspects of cyst nematodes.,cyst_nematode,pubmed,2005.0
+PMID35844398,"Quantitative detection of induced systemic resistance genes of potato roots upon ethylene treatment and cyst nematode, Globodera rostochiensis, infection during plant-nematode interactions.",cyst_nematode,pubmed,2022.0
+PMID19265881,Comparative Responses of Globodera rostochiensis and G. pallida to Hatching Chemicals.,cyst_nematode,pubmed,2001.0
+PMID39763270,Evaluating Resistance of Potato Cultivars and Breeding Clones to Golden Cyst Nematode Globodera rostochiensis in China.,cyst_nematode,pubmed,2025.0
+PMID32587595,"Mediation of Potato-Potato Cyst Nematode, G. rostochiensis Interaction by Specific Root Exudate Compounds.",cyst_nematode,pubmed,2020.0
+PMID40331252,Revisiting steroidal glycoalkaloids as hatching stimulants for Globodera rostochiensis and Globodera pallida.,cyst_nematode,pubmed,2025.0
+PMID30727167,"Identification and Characterization of Pale Potato Cyst Nematode (Globodera pallida) in Teplá, the Czech Republic.",cyst_nematode,pubmed,2012.0
+PMID26863445,Microbial Communities in Globodera pallida Females Raised in Potato Monoculture Soil.,cyst_nematode,pubmed,2016.0
+PMID27286965,"The genome of the yellow potato cyst nematode, Globodera rostochiensis, reveals insights into the basis of parasitism and virulence.",cyst_nematode,pubmed,2016.0
+PMID31170914,What determines host specificity in hyperspecialized plant parasitic nematodes?,cyst_nematode,pubmed,2019.0
+PMID29533165,A Spatial Analysis of the Potato Cyst Nematode Globodera pallida in Idaho.,cyst_nematode,pubmed,2018.0
+PMID23253858,Activation of hatching in diapaused and quiescent Globodera pallida.,cyst_nematode,pubmed,2013.0
+PMID42088868,Scientific Opinion on the risks to plant health posed by European versus non-European populations of the potato cyst nematodes Globodera pallida and Globodera rostochiensis.,cyst_nematode,pubmed,2012.0
+PMID30690964,Optimizing Trehalose-Based Quantification of Live Eggs in Potato Cyst Nematodes (Globodera rostochiensis and G. pallida).,cyst_nematode,pubmed,2015.0
+PMID27812363,SPRYSEC Effectors: A Versatile Protein-Binding Platform to Disrupt Plant Innate Immunity.,cyst_nematode,pubmed,2016.0
+PMID30743404,"The Golden Potato Cyst Nematode Globodera rostochiensis Pathotype Ro1 in the Saint-Amable Regulated Area in Quebec, Canada.",cyst_nematode,pubmed,2010.0
+PMID18944545,Development and Evaluation of Sampling Methods for Fields with Infestation Foci of Potato Cyst Nematodes (Globodera rostochiensis and G. pallida).,cyst_nematode,pubmed,2000.0
+PMID11087915,"Cloning, expression and functional characterisation of a peroxiredoxin from the potato cyst nematode Globodera rostochiensis.",cyst_nematode,pubmed,2000.0
+WIKI_Globodera_rostochiensis,Globodera rostochiensis,cyst_nematode,wikipedia,
+WIKI_Globodera_pallida,Globodera pallida,cyst_nematode,wikipedia,
+PMID35372265,Sex Pheromones of the Potato Tuber Moth (Phthorimaea operculella).,tuber_moth,pubmed,2022.0
+PMID34792271,"Optimization and field evaluation of sex-pheromone of potato tuber moth, Phthorimaea operculella Zeller (Lepidoptera: Gelechiidae).",tuber_moth,pubmed,2022.0
+PMID32907645,"Biocontrol potential of Steinernema cholashanense (Nguyen) on larval and pupal stages of potato tuber moth, Phthorimaea operculella (Zeller).",tuber_moth,pubmed,2020.0
+PMID33569012,"Identification and Functional Characterization of Two Putative Pheromone Receptors in the Potato Tuber Moth, Phthorimaea operculella.",tuber_moth,pubmed,2020.0
+PMID30047232,Phosphite alters the behavioral response of potato tuber moth (Phthorimaea operculella) to field-grown potato.,tuber_moth,pubmed,2019.0
+PMID38646768,Ecological niche shift and suitable area expansion of a globally invasive species Phthorimaea operculella.,tuber_moth,pubmed,2024.0
+PMID35499984,"Establishment of Beauveria bassiana as a fungal endophyte in potato plants and its virulence against potato tuber moth, Phthorimaea operculella (Lepidoptera: Gelechiidae).",tuber_moth,pubmed,2023.0
+PMID17885793,Differential attractiveness of potato tuber volatiles to Phthorimaea operculella (Gelechiidae) and the predator Orius insidiosus (Anthocoridae).,tuber_moth,pubmed,2007.0
+PMID34477288,Potato plant variety affects the performance and oviposition preference of Phthorimaea operculella Zeller (Lepidoptera: Gelechiidae).,tuber_moth,pubmed,2022.0
+PMID11020789,"Population biology of the potato tuber moth, Phthorimaea operculella (Lepidoptera: Gelechiidae), in two potato cropping systems in Israel.",tuber_moth,pubmed,2000.0
+PMID30539388,"Oviposition Deterrents in Larval Frass of Potato Tuberworm Moth, Phthorimaea operculella (Lepidoptera: Gelechiidae).",tuber_moth,pubmed,2019.0
+PMID37781866,Knocking down a DNA demethylase gene affects potato plant defense against a specialist insect herbivore.,tuber_moth,pubmed,2024.0
+PMID34202396,Different Performance of Phthorimaea operculella Zeller (Lepidoptera: Gelechiidae) among Four Potato Tuber Varieties under Laboratory Condition.,tuber_moth,pubmed,2021.0
+PMID30550745,Interaction of Phthorimaea operculella granulovirus with a Nosema sp. microsporidium in larvae of Phthorimaea operculella.,tuber_moth,pubmed,2019.0
+PMID36661954,UHPLC-MS/MS Analysis of the Accumulation and Excretion of Steroidal Glycoalkaloids Consumed by Potato Tuber Moth (Phthorimaea operculella) Larvae under Different Feeding Treatments.,tuber_moth,pubmed,2022.0
+PMID35484875,Glutamicibacter halophytocola-mediated host fitness of potato tuber moth on Solanaceae crops.,tuber_moth,pubmed,2022.0
+PMID33240306,Plant Chemistry Determines Host Preference and Performance of an Invasive Insect.,tuber_moth,pubmed,2020.0
+PMID30814879,Development of transgenic tobacco lines with pyramided insect resistant genes.,tuber_moth,pubmed,2018.0
+PMID27271946,Seasonal Population Dynamics of Three Potato Pests in Washington State.,tuber_moth,pubmed,2016.0
+PMID40332921,4-Ethylacetophenone from Potato Plants Repels Phthorimaea operculella and Inhibits Oviposition: A Sustainable Management Strategy.,tuber_moth,pubmed,2025.0
+PMID39390786,"Synthesis and bioactivity studies of the potato tuber moth, Phthorimaea operculella Zeller (Lepidoptera: Gelechiidae) sex pheromone analogs.",tuber_moth,pubmed,2025.0
+PMID30970670,Effects of a Covert Infection with Phthorimaea operculella granulovirus in Insect Populations of Phthorimaea operculella.,tuber_moth,pubmed,2019.0
+PMID28842624,"Characterization and RNAi-mediated knockdown of Chitin Synthase A in the potato tuber moth, Phthorimaea operculella.",tuber_moth,pubmed,2017.0
+PMID26470389,Synergistic Effects of Oxygen on Phosphine and Ethyl Formate for the Control of Phthorimaea operculella (Lepidoptera: Gelechiidae).,tuber_moth,pubmed,2015.0
+PMID30476129,Infestation Levels and Molecular Identification Based on Mitochondrial COI Barcode Region of Five Invasive Gelechiidae Pest Species in Kenya.,tuber_moth,pubmed,2019.0
+PMID20870793,Genetic and biological analysis of Colombian Phthorimaea operculella granulovirus isolated from Tecia solanivora (Lepidoptera: Gelechiidae).,tuber_moth,pubmed,2010.0
+PMID40875530,Reproductive interference between Phthorimaea absoluta and Phthorimaea operculella (Lepidoptera: Gelechiidae) on 2 host plants.,tuber_moth,pubmed,2025.0
+PMID36463249,"Chromosomal-level genome assembly of potato tuberworm, Phthorimaea operculella: a pest of solanaceous crops.",tuber_moth,pubmed,2022.0
+PMID37687339,Comparative Transcriptome Analysis of Defense Response of Potato to Phthorimaea operculella Infestation.,tuber_moth,pubmed,2023.0
+PMID42188141,"Isolation, Identification and Measurement of Virulence Against the Potato Tuber Moth, Phthorimaea operculella, of Metarhizium robertsii ML-2.",tuber_moth,pubmed,2026.0
+PMID17435325,"Electroantennogram responses of the potato tuber moth, Phthorimaea operculella (Lepidoptera; Gelichiidae)to plant volatiles.",tuber_moth,pubmed,2007.0
+PMID30794120,Elucidating the genetic diversity of Phthorimaea operculella granulovirus (PhopGV).,tuber_moth,pubmed,2019.0
+PMID35693154,Disentangling the Potato Tuber Moth-Induced Early-Defense Response by Simulated Herbivory in Potato Plants.,tuber_moth,pubmed,2022.0
+PMID33306098,Fumigant Toxicity and Oviposition Deterrent Activity of Volatile Constituents from Asari Radix et Rhizoma against Phthorimaea operculella (Lepidoptera: Gelechiidae).,tuber_moth,pubmed,2020.0
+PMID15802757,Characterization of a newly established potato tuber moth (Phthorimaea operculella Zeller) cell line.,tuber_moth,pubmed,2005.0
+PMID35924491,Heat stress affects potato's volatile emissions that mediate agronomically important trophic interactions.,tuber_moth,pubmed,2022.0
+PMID32625661,Pest categorisation of Tecia solanivora.,tuber_moth,pubmed,2018.0
+PMID32160875,Midgut microbiota diversity of potato tuber moth associated with potato tissue consumed.,tuber_moth,pubmed,2020.0
+PMID40891209,SOBIR1 Links Potato Responses to Potato Tuber Moth Attack and High Temperature Stress.,tuber_moth,pubmed,2025.0
+PMID23885440,Efficiency of guva and lemon grass fine dusts on the potato tuber moth Phthorimaea operculella (Zeller) (Lepidoptera: Gelechiidae).,tuber_moth,pubmed,2012.0
+WIKI_Phthorimaea_operculella,Phthorimaea operculella,tuber_moth,wikipedia,
+PMID31575743,Overcoming insecticide resistance through computational inhibitor design.,aphid_vector,pubmed,2019.0
+PMID32059835,Behavioral and physiological effects of Viola spp. cyclotides on Myzus persicae (Sulz.).,aphid_vector,pubmed,2020.0
+PMID15056357,DNA methylation in insects.,aphid_vector,pubmed,2004.0
+PMID39021237,Densovirus infection facilitates plant-virus transmission by an aphid.,aphid_vector,pubmed,2024.0
+PMID25455904,Quantitation and localization of pospiviroids in aphids.,aphid_vector,pubmed,2015.0
+PMID31065807,Ethylene signaling mediates potyvirus spread by aphid vectors.,aphid_vector,pubmed,2019.0
+PMID18021414,"Genomic resources for Myzus persicae: EST sequencing, SNP identification, and microarray design.",aphid_vector,pubmed,2007.0
+PMID33436688,Comparison of root tolerance to drought and aphid (Myzus persicae Sulzer) resistance among different potato (Solanum tuberosum L.) cultivars.,aphid_vector,pubmed,2021.0
+PMID34263534,Efficacy and biosafety assessment of neuropeptide CAPA analogues against the peach-potato aphid (Myzus persicae).,aphid_vector,pubmed,2022.0
+PMID33608591,Synthesis of novel phytol-derived γ-butyrolactones and evaluation of their biological activity.,aphid_vector,pubmed,2021.0
+PMID31553792,Organic Soils Control Beetle Survival While Competitors Limit Aphid Population Growth.,aphid_vector,pubmed,2019.0
+PMID12233179,Temporal and spatial dynamics of insecticide resistance in Myzus persicae (Hemiptera: Aphididae).,aphid_vector,pubmed,2002.0
+PMID40668932,Aphid effectors suppress plant immunity via recruiting defense proteins to processing bodies.,aphid_vector,pubmed,2025.0
+PMID34199264,Quercetin and Rutin as Modifiers of Aphid Probing Behavior.,aphid_vector,pubmed,2021.0
+PMID27828995,Plant Responses to Brief Touching: A Mechanism for Early Neighbour Detection?,aphid_vector,pubmed,2016.0
+PMID34333861,Identification of novel aphid-killing bacteria to protect plants.,aphid_vector,pubmed,2022.0
+PMID35900771,Spirotetramat resistance in Myzus persicae (Sulzer) (Hemiptera: Aphididae) and its association with the presence of the A2666V mutation.,aphid_vector,pubmed,2022.0
+PMID17680312,Myzus persicae is arrested more by blends than by individual compounds elevated in headspace of PLRV-infected potato.,aphid_vector,pubmed,2007.0
+PMID24855024,"The evolution of insecticide resistance in the peach potato aphid, Myzus persicae.",aphid_vector,pubmed,2014.0
+PMID16291090,Pharmacological profiles of recombinant and native insect nicotinic acetylcholine receptors.,aphid_vector,pubmed,2005.0
+PMID18330110,Reproduction and feeding behavior of Myzus persicae on four cereals.,aphid_vector,pubmed,2008.0
+PMID26176501,"Insect Antifeedant Potential of Xanthohumol, Isoxanthohumol, and Their Derivatives.",aphid_vector,pubmed,2015.0
+PMID32668610,Effect of Naringenin and Its Derivatives on the Probing Behavior of Myzus persicae (Sulz.).,aphid_vector,pubmed,2020.0
+PMID21884729,Assessing aphids potato virus Y-transmission efficiency: A new approach.,aphid_vector,pubmed,2011.0
+PMID26395997,Development and Reproduction of Chrysoperla externa (Hagen) (Neuroptera: Chrysopidae) Fed on Myzus persicae (Sulzer) (Hemiptera: Aphididae) Vectoring Potato leafroll virus (PLRV).,aphid_vector,pubmed,2015.0
+PMID28666897,Sequential acquisition of Potato virus Y strains by Myzus persicae favors the transmission of the emerging recombinant strains.,aphid_vector,pubmed,2017.0
+PMID11137160,Some epidemiological approaches to the control of aphid-borne virus diseases in seed potato crops in northern Europe.,aphid_vector,pubmed,2000.0
+PMID14624892,Probiotic effects of beta-glucuronidase on the peach-potato aphid Myzus persicae (Aphididae).,aphid_vector,pubmed,2003.0
+PMID38355730,Natural selection and genetic diversity maintenance in a parasitic wasp during continuous biological control application.,aphid_vector,pubmed,2024.0
+PMID31817160,Leaf Morphological and Biochemical Responses of Three Potato (Solanum tuberosum L.) Cultivars to Drought Stress and Aphid (Myzus persicae Sulzer) Infestation.,aphid_vector,pubmed,2019.0
+PMID34984812,Target site mutations underlying insecticide resistance in Tunisian populations of Myzus persicae (Sulzer) on peach orchards and potato crops.,aphid_vector,pubmed,2022.0
+PMID39041680,Myzus persicae resistance to neonicotinoids-unravelling the contribution of different mechanisms to phenotype.,aphid_vector,pubmed,2024.0
+PMID18705846,Lettuce mosaic virus: from pathogen diversity to host interactors.,aphid_vector,pubmed,2008.0
+PMID23356052,Aphid feeding behavior in relation to potato virus Y (PVY) acquisition.,aphid_vector,pubmed,2012.0
+PMID29528399,Lethal and Sublethal Effects of Mineral Oil on Potato Pests.,aphid_vector,pubmed,2018.0
+PMID33494162,Direct and Indirect Effect via Endophytism of Entomopathogenic Fungi on the Fitness of Myzus persicae and Its Ability to Spread PLRV on Tobacco.,aphid_vector,pubmed,2021.0
+WIKI_Myzus_persicae,Myzus persicae,aphid_vector,wikipedia,

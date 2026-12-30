@@ -1,0 +1,113 @@
+qid,scope,version,system,recall@5,precision@5,ndcg@5,mrr@5,hit@5
+FQ03,In-scope (closest match),english,R1,0.0,0.0,0.0,0.0,0.0
+FQ03,In-scope (closest match),english,R2,0.018633540372670808,0.6,0.639945385422766,1.0,1.0
+FQ03,In-scope (closest match),english,R3,0.018633540372670808,0.6,0.4912596920895758,0.5,1.0
+FQ03,In-scope (closest match),english,R4,0.018633540372670808,0.6,0.4912596920895758,0.5,1.0
+FQ03,In-scope (closest match),urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ03,In-scope (closest match),urdu,R2,0.006211180124223602,0.2,0.16958010263680806,0.3333333333333333,1.0
+FQ03,In-scope (closest match),urdu,R3,0.006211180124223602,0.2,0.14606834984270645,0.25,1.0
+FQ03,In-scope (closest match),urdu,R4,0.012422360248447204,0.4,0.3156484524795145,0.3333333333333333,1.0
+FQ03,In-scope (closest match),roman_urdu_formal,R1,0.0,0.0,0.0,0.0,0.0
+FQ03,In-scope (closest match),roman_urdu_formal,R2,0.006211180124223602,0.2,0.14606834984270645,0.25,1.0
+FQ03,In-scope (closest match),roman_urdu_formal,R3,0.006211180124223602,0.2,0.14606834984270645,0.25,1.0
+FQ03,In-scope (closest match),roman_urdu_formal,R4,0.012422360248447204,0.4,0.34519134224686937,0.5,1.0
+FQ03,In-scope (closest match),roman_urdu_informal,R1,0.0,0.0,0.0,0.0,0.0
+FQ03,In-scope (closest match),roman_urdu_informal,R2,0.0,0.0,0.0,0.0,0.0
+FQ03,In-scope (closest match),roman_urdu_informal,R3,0.012422360248447204,0.4,0.5531464700081437,1.0,1.0
+FQ03,In-scope (closest match),roman_urdu_informal,R4,0.018633540372670808,0.6,0.6548086577531307,1.0,1.0
+FQ05,In-scope (ambiguous),english,R1,0.011049723756906077,0.8,0.8539316501572937,1.0,1.0
+FQ05,In-scope (ambiguous),english,R2,0.0055248618784530384,0.4,0.30078518014914984,0.3333333333333333,1.0
+FQ05,In-scope (ambiguous),english,R3,0.011049723756906077,0.8,0.8687949224876582,1.0,1.0
+FQ05,In-scope (ambiguous),english,R4,0.011049723756906077,0.8,0.8687949224876582,1.0,1.0
+FQ05,In-scope (ambiguous),urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ05,In-scope (ambiguous),urdu,R2,0.0,0.0,0.0,0.0,0.0
+FQ05,In-scope (ambiguous),urdu,R3,0.008287292817679558,0.6,0.6843515475204855,1.0,1.0
+FQ05,In-scope (ambiguous),urdu,R4,0.008287292817679558,0.6,0.6548086577531307,1.0,1.0
+FQ05,In-scope (ambiguous),roman_urdu_formal,R1,0.0,0.0,0.0,0.0,0.0
+FQ05,In-scope (ambiguous),roman_urdu_formal,R2,0.0055248618784530384,0.4,0.5087403079104241,1.0,1.0
+FQ05,In-scope (ambiguous),roman_urdu_formal,R3,0.0055248618784530384,0.4,0.5531464700081437,1.0,1.0
+FQ05,In-scope (ambiguous),roman_urdu_formal,R4,0.011049723756906077,0.8,0.8687949224876582,1.0,1.0
+FQ05,In-scope (ambiguous),roman_urdu_informal,R1,0.0027624309392265192,0.2,0.16958010263680806,0.3333333333333333,1.0
+FQ05,In-scope (ambiguous),roman_urdu_informal,R2,0.0055248618784530384,0.4,0.34519134224686937,0.5,1.0
+FQ05,In-scope (ambiguous),roman_urdu_informal,R3,0.011049723756906077,0.8,0.8687949224876582,1.0,1.0
+FQ05,In-scope (ambiguous),roman_urdu_informal,R4,0.011049723756906077,0.8,0.8687949224876582,1.0,1.0
+FQ06,In-scope,english,R1,0.02531645569620253,0.8,0.8539316501572937,1.0,1.0
+FQ06,In-scope,english,R2,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,english,R3,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,english,R4,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ06,In-scope,urdu,R2,0.006329113924050633,0.2,0.21398626473452756,0.5,1.0
+FQ06,In-scope,urdu,R3,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,urdu,R4,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_formal,R1,0.006329113924050633,0.2,0.14606834984270645,0.25,1.0
+FQ06,In-scope,roman_urdu_formal,R2,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_formal,R3,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_formal,R4,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_informal,R1,0.02531645569620253,0.8,0.6608397947263839,0.5,1.0
+FQ06,In-scope,roman_urdu_informal,R2,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_informal,R3,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ06,In-scope,roman_urdu_informal,R4,0.03164556962025317,1.0,1.0,1.0,1.0
+FQ09,In-scope,english,R1,0.023255813953488372,0.8,0.8687949224876582,1.0,1.0
+FQ09,In-scope,english,R2,0.023255813953488372,0.8,0.6608397947263839,0.5,1.0
+FQ09,In-scope,english,R3,0.023255813953488372,0.8,0.8539316501572937,1.0,1.0
+FQ09,In-scope,english,R4,0.023255813953488372,0.8,0.8539316501572937,1.0,1.0
+FQ09,In-scope,urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ09,In-scope,urdu,R2,0.011627906976744186,0.4,0.48522855511632257,1.0,1.0
+FQ09,In-scope,urdu,R3,0.029069767441860465,1.0,1.0,1.0,1.0
+FQ09,In-scope,urdu,R4,0.01744186046511628,0.6,0.6992148198508501,1.0,1.0
+FQ09,In-scope,roman_urdu_formal,R1,0.029069767441860465,1.0,1.0,1.0,1.0
+FQ09,In-scope,roman_urdu_formal,R2,0.023255813953488372,0.8,0.7860137352654724,1.0,1.0
+FQ09,In-scope,roman_urdu_formal,R3,0.029069767441860465,1.0,1.0,1.0,1.0
+FQ09,In-scope,roman_urdu_formal,R4,0.023255813953488372,0.8,0.8539316501572937,1.0,1.0
+FQ09,In-scope,roman_urdu_informal,R1,0.023255813953488372,0.8,0.830419897363192,1.0,1.0
+FQ09,In-scope,roman_urdu_informal,R2,0.023255813953488372,0.8,0.8539316501572937,1.0,1.0
+FQ09,In-scope,roman_urdu_informal,R3,0.023255813953488372,0.8,0.7860137352654724,1.0,1.0
+FQ09,In-scope,roman_urdu_informal,R4,0.023255813953488372,0.8,0.8539316501572937,1.0,1.0
+FQ11,Adjacent / ambiguous,english,R1,0.005988023952095809,0.2,0.21398626473452756,0.5,1.0
+FQ11,Adjacent / ambiguous,english,R2,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,english,R3,0.011976047904191617,0.4,0.5087403079104241,1.0,1.0
+FQ11,Adjacent / ambiguous,english,R4,0.011976047904191617,0.4,0.5087403079104241,1.0,1.0
+FQ11,Adjacent / ambiguous,urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,urdu,R2,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,urdu,R3,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,urdu,R4,0.005988023952095809,0.2,0.13120507751234178,0.2,1.0
+FQ11,Adjacent / ambiguous,roman_urdu_formal,R1,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,roman_urdu_formal,R2,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,roman_urdu_formal,R3,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,roman_urdu_formal,R4,0.005988023952095809,0.2,0.16958010263680806,0.3333333333333333,1.0
+FQ11,Adjacent / ambiguous,roman_urdu_informal,R1,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,roman_urdu_informal,R2,0.0,0.0,0.0,0.0,0.0
+FQ11,Adjacent / ambiguous,roman_urdu_informal,R3,0.005988023952095809,0.2,0.16958010263680806,0.3333333333333333,1.0
+FQ11,Adjacent / ambiguous,roman_urdu_informal,R4,0.005988023952095809,0.2,0.13120507751234178,0.2,1.0
+FQ12,In-scope,english,R1,0.021052631578947368,0.8,0.830419897363192,1.0,1.0
+FQ12,In-scope,english,R2,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,english,R3,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,english,R4,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ12,In-scope,urdu,R2,0.010526315789473684,0.4,0.5531464700081437,1.0,1.0
+FQ12,In-scope,urdu,R3,0.015789473684210527,0.6,0.4468535299918563,0.3333333333333333,1.0
+FQ12,In-scope,urdu,R4,0.015789473684210527,0.6,0.4912596920895758,0.5,1.0
+FQ12,In-scope,roman_urdu_formal,R1,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,roman_urdu_formal,R2,0.021052631578947368,0.8,0.8539316501572937,1.0,1.0
+FQ12,In-scope,roman_urdu_formal,R3,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,roman_urdu_formal,R4,0.02631578947368421,1.0,1.0,1.0,1.0
+FQ12,In-scope,roman_urdu_informal,R1,0.010526315789473684,0.4,0.38356636737133565,0.5,1.0
+FQ12,In-scope,roman_urdu_informal,R2,0.015789473684210527,0.6,0.5296347172140421,0.5,1.0
+FQ12,In-scope,roman_urdu_informal,R3,0.021052631578947368,0.8,0.8687949224876582,1.0,1.0
+FQ12,In-scope,roman_urdu_informal,R4,0.021052631578947368,0.8,0.8687949224876582,1.0,1.0
+FQ13,Adjacent / ambiguous,english,R1,0.0055248618784530384,0.4,0.5531464700081437,1.0,1.0
+FQ13,Adjacent / ambiguous,english,R2,0.0027624309392265192,0.2,0.3391602052736161,1.0,1.0
+FQ13,Adjacent / ambiguous,english,R3,0.0027624309392265192,0.2,0.14606834984270645,0.25,1.0
+FQ13,Adjacent / ambiguous,english,R4,0.0027624309392265192,0.2,0.14606834984270645,0.25,1.0
+FQ13,Adjacent / ambiguous,urdu,R1,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,urdu,R2,0.0055248618784530384,0.4,0.5087403079104241,1.0,1.0
+FQ13,Adjacent / ambiguous,urdu,R3,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,urdu,R4,0.0055248618784530384,0.4,0.27727342735504823,0.25,1.0
+FQ13,Adjacent / ambiguous,roman_urdu_formal,R1,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_formal,R2,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_formal,R3,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_formal,R4,0.0027624309392265192,0.2,0.13120507751234178,0.2,1.0
+FQ13,Adjacent / ambiguous,roman_urdu_informal,R1,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_informal,R2,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_informal,R3,0.0,0.0,0.0,0.0,0.0
+FQ13,Adjacent / ambiguous,roman_urdu_informal,R4,0.0,0.0,0.0,0.0,0.0

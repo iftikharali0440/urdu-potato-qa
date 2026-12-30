@@ -1,0 +1,13 @@
+lang,cmp,diff,p
+english,R4 vs R3,0.0,1.0
+english,R3 vs R2,0.148,0.0059
+english,R2 vs R1,-0.057,0.3704
+english,R4 vs R2,0.148,0.0059
+urdu,R4 vs R3,0.268,0.0017
+urdu,R3 vs R2,0.016,0.7822
+urdu,R2 vs R1,0.233,0.0009
+urdu,R4 vs R2,0.284,0.0013
+roman_urdu,R4 vs R3,0.138,0.0272
+roman_urdu,R3 vs R2,0.107,0.0277
+roman_urdu,R2 vs R1,0.007,0.8559
+roman_urdu,R4 vs R2,0.245,0.0006

@@ -1,0 +1,6 @@
+lang,system,n,correct,correct2,supported
+english,R3,24,1.917,0.958,0.708
+roman_urdu,R3,24,1.5,0.708,0.333
+roman_urdu,R4,24,1.5,0.667,0.417
+urdu,R3,24,0.667,0.333,0.208
+urdu,R4,24,0.458,0.208,0.458
